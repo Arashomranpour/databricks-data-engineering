@@ -1,0 +1,6 @@
+.env
+*.csv
+__pycache__/
+.ipynb_checkpoints/
+.databricks/
+.DS_Store
